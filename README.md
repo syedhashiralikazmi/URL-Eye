@@ -49,3 +49,7 @@ g++ -std=c++11 PhishingDetectionSystem.cpp -o url-eye
 
 - **Rule-Based Engine:** URL-EYE uses deterministic string parsing, keyword matching, and heuristic scoring rather than machine learning.
 - **Offline Mode:** Stage 2 uses offline-safe demo metadata and Stage 3 is skipped automatically when no HTML sample is supplied.
+
+
+
+> **Disclaimer:** The original concept, architecture, and workflow for **URL-EYE** are my own idea. The C++ implementation code was written with the assistance of AI.
